@@ -1,0 +1,9 @@
+.git
+.env
+.env.*
+build
+data
+*.class
+*.log
+tests
+target

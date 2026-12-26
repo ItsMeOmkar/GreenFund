@@ -1,0 +1,16 @@
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+
+# Build output and runtime data
+build/
+target/
+data/
+*.class
+*.log
+
+# Deployment tooling
+.vercel/
+.DS_Store
+Thumbs.db
